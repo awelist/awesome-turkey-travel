@@ -62,7 +62,7 @@ Navigating high-speed YHT train networks, intercity coaches, domestic aviation, 
 - [Pamukkale & Hierapolis Official Guide](https://www.ktb.gov.tr/) - Visitor portal for exploring the travertine thermal white terraces and ancient spa city ruins.
 
 ### Turkish Riviera & Mediterranean Coast
-
+- [Türkiye Vibe (Antalya Guides)](https://turkiyevibe.com/en/antalya/) - Independent, ad-free 5-language travel logistics platform covering Antalya transit, Antalyakart fares, neighborhoods, beaches, and verified local regulations.
 - [Antalya Provincial Culture and Tourism Portal](https://www.ktb.gov.tr/) - Official regional travel guide for exploring the historic Kaleiçi old town, Mediterranean beaches, and the Lycian Way hiking trail.
 
 ## Digital Nomad & Remote Work
